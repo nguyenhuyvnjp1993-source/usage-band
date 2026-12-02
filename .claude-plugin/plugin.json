@@ -1,0 +1,6 @@
+{
+  "name": "usage-band",
+  "version": "0.1.0",
+  "description": "Dải hạn mức 5 giờ / tuần và token, chi phí ước tính của phiên, ngay trên ô nhập lệnh",
+  "types": "./types/index.d.ts"
+}
